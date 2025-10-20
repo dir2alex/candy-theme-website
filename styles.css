@@ -1,0 +1,158 @@
+body {
+    background: linear-gradient(135deg, #ffb6c1 0%, #ffe4e1 33%);
+    background-image: url("https://i.pinimg.com/1200x/46/36/93/463693449a0c5638c9d0a1c9cd904cf0.jpg");
+    font-family: "Gorditas", serif;
+    margin: 0;
+    padding: 0;
+    color: #a0527a;
+    text-align: center;
+    }
+.gorditas-regular {
+  font-family: "Gorditas", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gorditas-bold {
+  font-family: "Gorditas", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+header {
+    background: #f7b9ec;
+    position: relative;
+    z-index: 1;
+    padding: 2rem 1rem 2.5rem 1rem;
+    text-align: center;
+    }
+header h1 {
+    font-family: "Gorditas", serif;
+    font-size: 3rem;
+    color: #ff69b4;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 1px 2px 0 #fff;
+    }
+nav {
+    margin-top: 1rem;
+    text-align: center;
+    }
+nav a {
+    color: #ff69b4;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+    transition: color 0.2s;
+    }
+nav a:hover {
+    color: #a0527a;
+    }
+main {
+    background: #ffffff49;
+    position: relative;
+    z-index: 1;
+    margin: 0 auto;
+    padding: 2rem 1rem 2.5rem 1rem;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(255,182,193,0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+h2 {
+    color: #ff69b4;
+    font-family: "Gorditas", serif;
+    margin-top: 0;
+    }
+.candy-img {
+    display: block;
+    margin: 2rem auto;
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(255,182,193,0.3);
+    }
+footer {
+    background: #ffffff;
+    position: relative;
+    z-index: 1;
+    padding: 2.5rem 1rem 2rem 1rem;
+    }
+
+.stamp {
+  --r: 20px; /* control the radius */
+
+  height: 350px;
+  aspect-ratio: 1.5;
+  padding: var(--r);
+  background: #feddff;
+  mask: 
+    radial-gradient(50% 50%,#0000 66%,#000 67%) round 
+     var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r)), 
+    conic-gradient(#000 0 0) content-box;
+}
+
+.lollipop {
+  --r: 120px; /* control the size */
+  --c1: #fd99d7;
+  --c2: #4e4cb0;
+
+  height: calc(2* var(--r));
+  aspect-ratio: 1;
+  clip-path: circle();
+  display: flex;
+}
+.lollipop:before,
+.lollipop:after {
+  content: "";
+  flex: 1;
+  --g1:radial-gradient(50% 50%,var(--c1) 99%,#0000) no-repeat;
+  --g2:radial-gradient(50% 50%,var(--c2) 99%,#0000) no-repeat;
+  background: var(--g1) calc(sin(60deg)* var(--r)) calc(var(--r) / -2), var(--g2) calc(var(--r) / 2) calc(sin(-60deg)* var(--r)), var(--g1) 0 calc(-1* var(--r)), var(--g2) calc(var(--r) / -2) calc(sin(-60deg)* var(--r)), var(--g1) calc(sin(-60deg)* var(--r)) calc(var(--r) / -2), var(--g2) calc(-1* var(--r)) 0, var(--g1) calc(sin(-60deg)* var(--r)) calc(var(--r) / 2);
+  background-size: 200%;
+}
+.lollipop:after {
+   rotate: 180deg;
+}
+
+.front-layer {
+    position: fixed;   /* makes it float relative to the viewport */
+    bottom: 0;         /* align to bottom */
+    right: 0;          /* align to right */
+    z-index: 99999;    /* ensure it's on top of other content */
+    pointer-events: auto; /* set to none if you want clicks to pass through */
+    margin: 0;
+}
+
+.front-layer img {
+    display: block;
+    max-width: 180px;  /* adjust size as needed */
+    height: auto;
+}
+
+.left-side {
+    position: fixed;   /* makes it float relative to the viewport */
+    bottom: 0;         /* align to bottom */
+    left: 0;          /* align to left */
+    z-index: 99999;    /* ensure it's on top of other content */
+    pointer-events: auto; /* set to none if you want clicks to pass through */
+    margin: 0;
+}
+
+.left-side img {
+    display: block;
+    max-width: 180px;  /* adjust size as needed */
+    height: auto;
+}
+
+
+.gif-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
